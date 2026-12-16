@@ -220,6 +220,32 @@ export const schemaTypes = [
     },
   ],
 },
+
+// Celebration Intro: full-screen animated intro (waving flags + fireworks)
+// shown once per visit between two dates, e.g. Qatar National Day.
+{
+  name: 'celebrationIntro',
+  title: 'Celebration Intro (e.g. Qatar National Day)',
+  type: 'object',
+  description: 'Full-screen animated intro with waving Qatari flags and fireworks. Shows once per visit, only between the two dates (Qatar time). Never shown on ad landing pages.',
+  options: { collapsible: true, collapsed: true },
+  fields: [
+    { name: 'enabled', title: 'Enabled?', type: 'boolean', initialValue: false },
+    { name: 'startDate', title: 'Show from (Qatar date)', type: 'date' },
+    { name: 'endDate', title: 'Show until (Qatar date, included)', type: 'date' },
+    {
+      name: 'durationSeconds',
+      title: 'Length (seconds)',
+      type: 'number',
+      initialValue: 20,
+      validation: (Rule) => Rule.min(5).max(30),
+    },
+    { name: 'eyebrow', title: 'Small line above the title (e.g. the date)', type: 'localeString' },
+    { name: 'title', title: 'Title', type: 'localeString' },
+    { name: 'message', title: 'Greeting', type: 'localeString' },
+    { name: 'skipLabel', title: 'Skip button text', type: 'localeString' },
+  ],
+},
     ],
   },
 
