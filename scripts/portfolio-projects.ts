@@ -235,6 +235,56 @@ Around the models sit the pages that turn interest into business: test drive and
     showOnWebDevPage: true,
   },
 
+  // ── Al Hattab Trading (Next.js, headless CMS, online store) ────────────────
+  {
+    id: 'al-hattab-trading',
+    slug: 'al-hattab-trading',
+    order: 27,
+    title: L('Al Hattab Trading', 'الحطاب التجارية'),
+    clientName: L('Al Hattab Trading, Al Hattab Holding', 'الحطاب التجارية، الحطاب القابضة'),
+    websiteUrl: 'https://alhattabtrading.com',
+    category: L('Building Materials & Retail', 'مواد البناء والتجزئة'),
+    projectType: L('E-commerce website for interior finishes', 'متجر إلكتروني لتشطيبات الديكور الداخلي'),
+    technologies: ['Next.js', 'Headless CMS', 'Node.js', 'E-commerce'],
+    summary: L(
+      'An online store and showroom website for Al Hattab Trading, Qatar’s one-stop destination for ceramic, sanitary ware, lighting, wood, marble and paint.',
+      'متجر إلكتروني وموقع معارض للحطاب التجارية، وجهة قطر المتكاملة للسيراميك والأدوات الصحية والإضاءة والخشب والرخام والدهانات.',
+    ),
+    overview: L(
+      'Al Hattab Trading supplies premium interior finishes across six divisions and is an authorised dealer for brands like GROHE, ABB, Saudi Ceramics and Jazeera Paints. Its customers range from homeowners choosing a single mixer to contractors fitting out stadiums and hotels. They needed one website that works as a real online store for everyday buyers, a quotation tool for projects, and a showcase for the brands, showrooms and landmark projects behind the name.',
+      'تورّد الحطاب التجارية تشطيبات الديكور الداخلي الفاخرة عبر ستة أقسام، وهي وكيل معتمد لعلامات مثل GROHE وABB والسعودية للسيراميك ودهانات الجزيرة. ويتنوع عملاؤها من أصحاب المنازل الذين يختارون خلاطاً واحداً إلى المقاولين الذين ينفذون تشطيبات الملاعب والفنادق. واحتاجت إلى موقع واحد يعمل كمتجر إلكتروني حقيقي للمشترين اليوميين، وأداة لطلب عروض الأسعار للمشاريع، وواجهة تعرض العلامات والمعارض والمشاريع البارزة التي تقف خلف الاسم.',
+    ),
+    solution: L(
+      `A fast Next.js online store on a headless CMS, built so the Al Hattab team manages products, prices, brands and projects themselves.
+
+Shoppers browse by division and category, filter by brand, category and finish, and sort the results. The ceramic and porcelain division alone holds close to 600 products. Each product page shows the brand and dealer status, SKU, price per piece or per square metre, finish and use tags, downloads and full features, with add to cart, wishlist and free delivery above a set order value.
+
+Larger buyers can request a quotation for a single item or a whole list, so the same site serves both retail and project sales. Around the store sit brand pages, the three showrooms with opening hours and directions, a projects gallery filtered by sector (from Khalifa International Stadium to hotels, healthcare and residential towers), a journal, and customer accounts. Everything works in English and Arabic with right-to-left layouts.`,
+      `متجر إلكتروني سريع على Next.js ونظام إدارة محتوى Headless، مبني ليدير فريق الحطاب المنتجات والأسعار والعلامات والمشاريع بنفسه.
+
+يتصفح المتسوق حسب القسم والفئة، ويصفّي النتائج حسب العلامة والفئة واللمسة النهائية، ويرتّبها. ويضم قسم السيراميك والبورسلين وحده قرابة 600 منتج. وتعرض صفحة كل منتج العلامة وصفة الوكيل المعتمد، ورمز المنتج، والسعر للقطعة أو للمتر المربع، ووسوم اللمسة والاستخدام، والملفات القابلة للتحميل، والمواصفات الكاملة، مع الإضافة إلى السلة والمفضلة والتوصيل المجاني فوق قيمة طلب محددة.
+
+ويمكن للمشترين الكبار طلب عرض سعر لمنتج واحد أو لقائمة كاملة، فيخدم الموقع نفسه مبيعات التجزئة والمشاريع معاً. وحول المتجر صفحات العلامات التجارية، والمعارض الثلاثة مع مواعيد العمل والاتجاهات، ومعرض مشاريع مصنّف حسب القطاع (من استاد خليفة الدولي إلى الفنادق والمرافق الصحية والأبراج السكنية)، ومدونة، وحسابات العملاء. ويعمل كل ذلك بالعربية والإنجليزية مع تصميم من اليمين إلى اليسار.`,
+    ),
+    features: [
+      L('Online store with cart, wishlist and customer accounts', 'متجر إلكتروني مع سلة ومفضلة وحسابات للعملاء'),
+      L('Six divisions with filters by brand, category and finish', 'ستة أقسام مع تصفية حسب العلامة والفئة واللمسة النهائية'),
+      L('Product pages with SKU, unit pricing, tags and downloads', 'صفحات منتجات مع الرمز وسعر الوحدة والوسوم والملفات'),
+      L('Quotation requests for single items or project lists', 'طلب عروض أسعار لمنتج واحد أو لقوائم المشاريع'),
+      L('Authorised brand pages and three showroom pages', 'صفحات العلامات المعتمدة وثلاث صفحات للمعارض'),
+      L('Projects gallery filtered by sector', 'معرض مشاريع مصنّف حسب القطاع'),
+      L('Full English and Arabic with right-to-left layouts', 'العربية والإنجليزية بالكامل مع تصميم من اليمين إلى اليسار'),
+    ],
+    seo: {
+      metaTitle: L('Al Hattab Trading E-commerce Website | M&M', 'المتجر الإلكتروني للحطاب التجارية | M&M'),
+      metaDescription: L(
+        'How M&M built the Al Hattab Trading online store on Next.js and a headless CMS: six divisions, filters, quotations, showrooms and full Arabic.',
+        'كيف بنت M&M المتجر الإلكتروني للحطاب التجارية على Next.js ونظام إدارة محتوى Headless: ستة أقسام وتصفية وعروض أسعار ومعارض وعربية كاملة.',
+      ),
+    },
+    showOnWebDevPage: true,
+  },
+
   // ── Mirage Property (WordPress) ─────────────────────────────────────────────
   {
     id: 'mirage-property',
