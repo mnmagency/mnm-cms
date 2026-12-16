@@ -131,6 +131,60 @@ The B5 and B8 pages have their own configurators with a 360° exterior view, a 7
     showOnWebDevPage: true,
   },
 
+  // ── BYD Qatar (Next.js) ─────────────────────────────────────────────────────
+  {
+    id: 'byd-qatar',
+    slug: 'byd-qatar',
+    order: 22,
+    title: L('BYD Qatar', 'بي واي دي قطر'),
+    clientName: L('BYD Qatar by Mannai', 'بي واي دي قطر من مناعي'),
+    websiteUrl: 'https://www.bydqatar.com.qa',
+    category: L('Automotive', 'السيارات'),
+    projectType: L('Car brand website with range calculator', 'موقع علامة سيارات مع حاسبة المدى'),
+    technologies: ['Next.js', 'React', 'Node.js'],
+    summary: L(
+      'The official BYD website in Qatar, presenting twelve electric and plug-in hybrid models with a range calculator, test drive and quote requests, and service booking.',
+      'الموقع الرسمي لعلامة BYD في قطر، يعرض اثني عشر طرازاً كهربائياً وهجيناً قابلاً للشحن، مع حاسبة للمدى وطلبات تجربة القيادة وعروض الأسعار وحجز الصيانة.',
+    ),
+    overview: L(
+      'BYD is one of the world’s largest makers of electric and hybrid cars, brought to Qatar by Mannai. Many buyers here are choosing their first electric or hybrid car, so the website had to do two jobs: show a large and growing range clearly, and answer the questions people ask before they buy, like how far an electric car really goes. We designed and built a fast bilingual site in English and Arabic that does both, and turns that interest into test drives, quotes and service visits.',
+      'تُعد BYD من أكبر مصنّعي السيارات الكهربائية والهجينة في العالم، وقد قدّمتها مناعي إلى قطر. كثير من المشترين هنا يختارون أول سيارة كهربائية أو هجينة لهم، لذلك كان على الموقع أن يؤدي مهمتين: أن يعرض تشكيلة كبيرة ومتنامية بوضوح، وأن يجيب عن الأسئلة التي يطرحها الناس قبل الشراء، مثل المسافة الحقيقية التي تقطعها السيارة الكهربائية. صممنا وبنينا موقعاً سريعاً ثنائي اللغة بالعربية والإنجليزية يحقق الأمرين، ويحوّل هذا الاهتمام إلى تجارب قيادة وطلبات أسعار ومواعيد صيانة.',
+    ),
+    solution: L(
+      `A fast Next.js website covering all twelve models, from the ATTO 3 and SEAL to the SHARK 6 pickup and the seven-seat ATTO 8.
+
+Each model has its own page that opens with its headline figures (for the SEAL: 0 to 100 km/h in 3.8 seconds, up to 570 km of range and an 82.5 kWh battery), then walks through performance, exterior, interior, technology, charging, trims and full specifications, with a downloadable brochure.
+
+For the electric models we built a range calculator. Visitors pick a version, set the outdoor temperature, switch the air conditioning on or off and choose their mix of city, suburb and expressway driving, and the estimated range updates as they go.
+
+Test drive, quote and service booking forms know every model and trim, so each request reaches the Mannai team with the details they need. Technology pages explain the Blade Battery, Super DM hybrid and what a new energy vehicle is, and the whole site works in English and Arabic with right-to-left layouts.`,
+      `موقع Next.js سريع يغطي الطرازات الاثني عشر كلها، من ATTO 3 وSEAL إلى شاحنة SHARK 6 وسيارة ATTO 8 بسبعة مقاعد.
+
+لكل طراز صفحة خاصة تبدأ بأبرز أرقامه (في SEAL: من 0 إلى 100 كم/س في 3.8 ثانية، ومدى يصل إلى 570 كم، وبطارية بسعة 82.5 كيلوواط ساعة)، ثم تنتقل بين الأداء والتصميم الخارجي والداخلي والتكنولوجيا والشحن والفئات والمواصفات الكاملة، مع كتيّب قابل للتحميل.
+
+وللطرازات الكهربائية بنينا حاسبة للمدى. يختار الزائر الفئة، ويحدد درجة الحرارة في الخارج، ويشغّل التكييف أو يطفئه، ويوزّع قيادته بين المدينة والضواحي والطرق السريعة، فيتحدّث المدى المتوقع مباشرة.
+
+وتعرف نماذج تجربة القيادة وطلب السعر وحجز الصيانة كل طراز وفئة، فيصل كل طلب إلى فريق مناعي بالتفاصيل التي يحتاجها. وتشرح صفحات التكنولوجيا بطارية Blade وتقنية Super DM الهجينة ومعنى سيارات الطاقة الجديدة، ويعمل الموقع كاملاً بالعربية والإنجليزية مع تصميم من اليمين إلى اليسار.`,
+    ),
+    features: [
+      L('Twelve electric and plug-in hybrid models', 'اثنا عشر طرازاً كهربائياً وهجيناً قابلاً للشحن'),
+      L('Model pages with performance, trims, specs and brochure', 'صفحات طرازات مع الأداء والفئات والمواصفات والكتيّب'),
+      L('Range calculator: version, temperature, AC and driving mix', 'حاسبة المدى: الفئة والحرارة والتكييف ونمط القيادة'),
+      L('Test drive, quote and service booking by model and trim', 'حجز تجربة القيادة وطلب السعر والصيانة حسب الطراز والفئة'),
+      L('Technology pages: Blade Battery, Super DM and more', 'صفحات التكنولوجيا: بطارية Blade وSuper DM وغيرها'),
+      L('Offers, news, warranty and service pages', 'صفحات العروض والأخبار والضمان والصيانة'),
+      L('Full English and Arabic with right-to-left layouts', 'العربية والإنجليزية بالكامل مع تصميم من اليمين إلى اليسار'),
+    ],
+    seo: {
+      metaTitle: L('BYD Qatar Website and EV Range Calculator | M&M', 'موقع بي واي دي قطر وحاسبة المدى | M&M'),
+      metaDescription: L(
+        'How M&M built the BYD Qatar website on Next.js: twelve models, an EV range calculator, test drive, quote and service booking, in English and Arabic.',
+        'كيف بنت M&M موقع بي واي دي قطر على Next.js: اثنا عشر طرازاً، وحاسبة مدى للسيارات الكهربائية، وحجز تجربة القيادة والأسعار والصيانة، بالعربية والإنجليزية.',
+      ),
+    },
+    showOnWebDevPage: true,
+  },
+
   // ── Yangwang Qatar (WordPress) ──────────────────────────────────────────────
   {
     id: 'yangwang-qatar',
