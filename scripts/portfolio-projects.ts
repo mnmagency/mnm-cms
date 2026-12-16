@@ -235,6 +235,60 @@ Around the models sit the pages that turn interest into business: test drive and
     showOnWebDevPage: true,
   },
 
+  // ── HYPTEC Qatar (Next.js, headless CMS) ───────────────────────────────────
+  {
+    id: 'hyptec-qatar',
+    slug: 'hyptec-qatar',
+    order: 26,
+    title: L('HYPTEC Qatar', 'هايبتك قطر'),
+    clientName: L('HYPTEC Qatar, Al Rabban Automotive Group', 'هايبتك قطر، مجموعة الربان للسيارات'),
+    websiteUrl: 'https://www.hyptec.qa/en',
+    category: L('Automotive', 'السيارات'),
+    projectType: L('Luxury electric car launch website', 'موقع إطلاق سيارة كهربائية فاخرة'),
+    technologies: ['Next.js', 'Headless CMS', 'Node.js'],
+    summary: L(
+      'The launch website for HYPTEC in Qatar, presenting the HYPTEC HT luxury electric SUV with cinematic video, a colour selector and test drive and service booking.',
+      'موقع إطلاق علامة هايبتك في قطر، يقدّم سيارة HYPTEC HT الكهربائية الفاخرة بمقاطع فيديو سينمائية وأداة لاختيار الألوان وحجز تجربة القيادة والصيانة.',
+    ),
+    overview: L(
+      'HYPTEC is a premium electric car brand, brought to Qatar by Future EV Motors, part of Al Rabban Automotive Group. Its first model here, the HYPTEC HT, is known for its gull-wing rear doors and a lounge-like cabin. The brand was new to Qatar, so the website had to introduce it with real impact and turn first impressions into test drives.',
+      'هايبتك علامة سيارات كهربائية فاخرة، قدّمتها إلى قطر شركة Future EV Motors التابعة لمجموعة الربان للسيارات. ويتميّز أول طرازاتها هنا، HYPTEC HT، بأبواب خلفية على شكل أجنحة النورس ومقصورة تشبه الصالة الفاخرة. وبما أن العلامة جديدة في قطر، كان على الموقع أن يقدّمها بحضور قوي ويحوّل الانطباع الأول إلى تجارب قيادة.',
+    ),
+    solution: L(
+      `A fast Next.js website on a headless CMS, designed as a single cinematic story for the HYPTEC HT.
+
+It opens with a full-screen film of the car, then moves through the gull-wing doors (213 cm opening height), the exterior and interior in swipeable chapters, and the key figures: up to 520 km of WLTP range, 681 km in the city, 0 to 100 km/h in 5.8 seconds and a 3,088 mm wheelbase.
+
+A colour selector lets visitors switch between paint colours and between exterior and interior views. Safety and battery sections explain the technology, and dedicated pages cover the full model, warranty, brochure downloads and the Al Rabban Automotive Group.
+
+Test drive and service appointment forms send every request straight to the sales and service teams, and the whole site works in English and Arabic with right-to-left layouts.`,
+      `موقع Next.js سريع على نظام إدارة محتوى Headless، مصمم كقصة سينمائية واحدة لسيارة HYPTEC HT.
+
+يبدأ بفيلم للسيارة بملء الشاشة، ثم ينتقل إلى أبواب أجنحة النورس (بارتفاع فتح 213 سم)، والتصميم الخارجي والداخلي في فصول قابلة للتمرير، وأبرز الأرقام: مدى يصل إلى 520 كم وفق WLTP، و681 كم داخل المدينة، ومن 0 إلى 100 كم/س في 5.8 ثانية، وقاعدة عجلات بطول 3,088 مم.
+
+وتتيح أداة الألوان للزائر التبديل بين ألوان الطلاء وبين العرض الخارجي والداخلي. وتشرح أقسام السلامة والبطارية التكنولوجيا، بينما تغطي صفحات مخصصة الطراز كاملاً والضمان وتحميل الكتيّبات ومجموعة الربان للسيارات.
+
+وتُرسل نماذج حجز تجربة القيادة ومواعيد الصيانة كل طلب مباشرة إلى فريقي المبيعات والخدمة، ويعمل الموقع كاملاً بالعربية والإنجليزية مع تصميم من اليمين إلى اليسار.`,
+    ),
+    features: [
+      L('Full-screen cinematic video hero', 'واجهة رئيسية بفيديو سينمائي بملء الشاشة'),
+      L('Gull-wing doors, exterior and interior story chapters', 'فصول تعرض أبواب أجنحة النورس والتصميم الخارجي والداخلي'),
+      L('Key figures: range, acceleration and wheelbase', 'أبرز الأرقام: المدى والتسارع وقاعدة العجلات'),
+      L('Colour selector with exterior and interior views', 'أداة اختيار الألوان مع العرض الخارجي والداخلي'),
+      L('Test drive and service appointment booking', 'حجز تجربة القيادة ومواعيد الصيانة'),
+      L('Warranty, brochure downloads and group pages', 'صفحات الضمان وتحميل الكتيّبات والمجموعة'),
+      L('Full English and Arabic with right-to-left layouts', 'العربية والإنجليزية بالكامل مع تصميم من اليمين إلى اليسار'),
+    ],
+    seo: {
+      metaTitle: L('HYPTEC Qatar Electric Car Launch Website | M&M', 'موقع إطلاق هايبتك قطر | M&M'),
+      metaDescription: L(
+        'How M&M built the HYPTEC Qatar website on Next.js and a headless CMS: cinematic HYPTEC HT launch, colour selector, test drive booking and full Arabic.',
+        'كيف بنت M&M موقع هايبتك قطر على Next.js ونظام إدارة محتوى Headless: إطلاق سينمائي لسيارة HYPTEC HT، واختيار الألوان، وحجز تجربة القيادة، والعربية بالكامل.',
+      ),
+    },
+    showOnWebDevPage: true,
+  },
+
   // ── Al Hattab Trading (Next.js, headless CMS, online store) ────────────────
   {
     id: 'al-hattab-trading',
